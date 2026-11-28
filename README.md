@@ -1,2 +1,33 @@
-# TextFileAnalyzer
-A C++ program that analyzes text files and tracks word frequencies.
+# Text File Analyzer
+
+## Description
+
+...
+
+## Features
+
+- ...
+- ...
+- ...
+
+## Technologies Used
+
+...
+
+## How to Run
+
+1. ...
+2. ...
+3. ...
+
+## Screenshots
+
+Add screenshots here
+
+## What I Learned
+
+...
+
+## Future Improvements
+
+...
