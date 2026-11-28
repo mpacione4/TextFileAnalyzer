@@ -1,0 +1,4 @@
+C++ is a programming language.
+Programming is interesting.
+I enjoy learning C++.
+C++ is useful for software development.
