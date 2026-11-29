@@ -1,33 +1,37 @@
 # Text File Analyzer
 
-## Description
-
-...
+## Table of Contents
+- [Features](#features)
+- [Contributors](#contributors)
+- [Overview](#overview)
+- [Process Visuals and Demos](#process-visuals-and-demos)
+- [Installation and Usage](#installation-and-usage)
+- [Outcome](#outcome)
+- [Reflections](#reflections)
+- [Next Steps](#next-steps)
 
 ## Features
+- 
+- 
+- 
 
-- ...
-- ...
-- ...
+## Contributors
+- 
 
-## Technologies Used
-
+## Overview
 ...
 
-## How to Run
+## Process Visuals and Demos
+Add screenshots, diagrams, or demo videos here.
 
-1. ...
-2. ...
-3. ...
-
-## Screenshots
-
-Add screenshots here
-
-## What I Learned
-
+## Installation and Usage
 ...
 
-## Future Improvements
+## Outcome
+...
 
+## Reflections
+...
+
+## Next Steps
 ...
