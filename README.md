@@ -29,7 +29,19 @@ The general process works as follows:
   - The terminal displays a menu allowing the user to display statistics about the file, the frequency of each word, and to search for a specific word
     
 ## Process Visuals and Demos
-Add screenshots
+
+### Analyzing the Input File
+
+This part of the program reads the input file and processes its contents. The Analyzer class handles file analysis and gathers information for displaying statistics and word frequencies.
+
+### Searching and Counting Words
+
+The image above shows how the program allows users to search for a specific word and view how often it appears. This makes it easier to find information without having to manually go through the file.
+
+### Program Output
+
+This screenshot shows the program running in the terminal. The user can choose from the menu to display file statistics, view word frequencies, or search for a word.
+
 
 ## Installation and Usage
 1. Clone the repository: git clone https://github.com/mpacione4/TextFileAnalyzer.git
@@ -37,6 +49,7 @@ Add screenshots
 3. Compile the program: g++ -std=c++17 main.cpp Analyzer.cpp -o TextFileAnalyzer
 4. Run the program: ./TextFileAnalyzer
 
+   
 ### How to Use
 1. Run the program as instructed above
 2. Enter the name of the text file to analyze
