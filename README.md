@@ -42,7 +42,7 @@ This part of the program reads the input file and processes its contents. The An
 The image above shows how the program allows users to search for a specific word and view how often it appears. This makes it easier to find information without having to manually go through the file.
 
 ### Program Output
-
+![Analyzer code](analyzerOutput.png)
 This screenshot shows the program running in the terminal. The user can choose from the menu to display file statistics, view word frequencies, or search for a word.
 
 
