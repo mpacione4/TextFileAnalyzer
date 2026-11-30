@@ -31,10 +31,13 @@ The general process works as follows:
 ## Process Visuals and Demos
 
 ### Analyzing the Input File
+![Analyzer file](analyzefile.png)
 
 This part of the program reads the input file and processes its contents. The Analyzer class handles file analysis and gathers information for displaying statistics and word frequencies.
 
 ### Searching and Counting Words
+
+![Analyzer code](analyzer-code.png)
 
 The image above shows how the program allows users to search for a specific word and view how often it appears. This makes it easier to find information without having to manually go through the file.
 
